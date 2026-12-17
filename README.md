@@ -2,6 +2,12 @@
 
 A tiny Chrome (MV3) extension for inspecting typography on any page: hover text to see its font, size, line height, tracking, colour and **text decoration** (the bit Fonts Ninja misses).
 
+## vs Fonts Ninja
+
+On an underlined link, Fonts Ninja (top tooltip) shows no decoration. Font Inspector (bottom, pinned) reports `underline #7DDCA8` and highlights the exact text.
+
+![Font Inspector vs Fonts Ninja on an underlined link](docs/comparison.png)
+
 ## Features
 
 - Hover text → font family + weight/style, full `font-family` stack, size, line height (px + ratio), letter spacing, colour (any CSS colour → hex), `text-transform`, and underline/line-through style, thickness, colour and offset.
